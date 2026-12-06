@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "By 1 July 2027, AI-operated Bitcoin mining pools will control over 50% of the network's total hashrate."
+ENTRY = "By 1 July 2027, AI-operated Bitcoin mining pools will command over 50% of the network's total hashrate."
 
 
 def main():
